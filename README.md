@@ -47,3 +47,7 @@ You get back the rewritten script with each step marked, what changed, and a lis
 ## Credit
 
 The four-step method comes from [a reel by @addictive.storytelling](https://www.instagram.com/reel/Dg-T_nhon82/), described here in different words. This is an independent project and isn't affiliated with that creator or with Anthropic.
+
+## License
+
+[MIT](LICENSE)
